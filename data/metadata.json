@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/gaskhuang/bni-crawler",
-  "snapshot_date": "2026-11-23",
-  "updated_at": "2026-11-23T04:06:39.756137+00:00",
-  "records": 9307,
+  "snapshot_date": "2026-11-30",
+  "updated_at": "2026-11-30T04:47:37.502326+00:00",
+  "records": 9335,
   "fields": [
     "country_id",
     "country_name",
@@ -32,9 +32,9 @@
   "regions": 26,
   "chapters": 247,
   "changes": {
-    "added": 30,
-    "removed": 59,
-    "updated": 133
+    "added": 48,
+    "removed": 20,
+    "updated": 154
   },
   "crawler_commit": "cc7c982457a1bf8406aeeb8b982df49c6224045b"
 }
